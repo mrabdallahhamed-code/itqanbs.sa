@@ -409,6 +409,7 @@ p,.faq-a,.svc-item p{text-align:justify;text-align-last:left}
 @media(max-width:640px){.ft{grid-template-columns:1fr;gap:2rem}.ft>*{min-width:0}}
 /*sp2-tight*/@media(max-width:900px){section{padding-top:2.6rem;padding-bottom:2.6rem}.jr{padding-top:2.4rem;padding-bottom:2.4rem}.jr-grid{gap:.8rem}}</style>
 <link rel="stylesheet" href="/assets/reviews.css?v=3">
+<style id="ta-fix">[class*="card"] p,[class*="-item"] p,.page-hero p,.hero p,.cta p,.ft p,footer p{text-align:start;text-align-last:auto}@media(max-width:640px){p{text-align:start;text-align-last:auto}}</style>
 </head>
 <body>
 <a href="/en/#home" class="skip-link">Skip to content</a>
@@ -428,20 +429,35 @@ p,.faq-a,.svc-item p{text-align:justify;text-align-last:left}
 <main id="main">
 <section class="page-hero">
   <div class="crumb"><a href="/en/">Home</a><span class="sep">/</span><span class="cur">Success Stories</span></div>
-  <h1>The Results <em>Speak for Us</em></h1>
+  <h1>Our Clients &amp; Success Stories</h1>
   <p>We believe the best way to show the value of our services is to show what has actually been achieved for our clients.</p>
 </section>
-<section class="services-sec" style="text-align:center">
-  <p class="sd" style="max-width:640px;margin:0 auto;font-size:1.05rem;line-height:2">We don't want to tell you we help businesses grow.<br><strong style="color:var(--t)">We want to show you how it happened.</strong></p>
-</section>
-<section class="clients-sec" id="clients">
-  <div class="sl">Our Clients</div>
-  <h2 class="st">Companies that trusted us, and together we achieved success</h2>
-  <div class="gline"></div>
-  <div class="clients-grid"><div class="cl-card reveal" style="transition-delay:0.00s"><div class="cl-logo-wrap"><img src="/assets/clients/rheoserve.png" alt="Rheoserve Industrial Solutions Company" loading="lazy"></div><div><div class="cl-name">Rheoserve Industrial Solutions Company</div><div class="cl-type">Industrial Sector</div></div></div><div class="cl-card reveal" style="transition-delay:0.06s"><div class="cl-logo-wrap"><img src="/assets/clients/aswar.png" alt="Aswar United Holding Company" loading="lazy"></div><div><div class="cl-name">Aswar United Holding Company</div><div class="cl-type">Investment Sector</div></div></div><div class="cl-card reveal" style="transition-delay:0.12s"><div class="cl-logo-wrap"><img src="/assets/clients/nsr-event.png" alt="Rikaz Najd Company" loading="lazy"></div><div><div class="cl-name">Rikaz Najd Company</div><div class="cl-type">Commercial Sector</div></div></div><div class="cl-card reveal" style="transition-delay:0.00s"><div class="cl-logo-wrap"><img src="/assets/clients/anfas-care.png" alt="Anfas Care Company" loading="lazy"></div><div><div class="cl-name">Anfas Care Company</div><div class="cl-type">Services Sector</div></div></div><div class="cl-card reveal" style="transition-delay:0.06s"><div class="cl-logo-wrap"><img src="/assets/clients/nuqwa.png" alt="Nuqwa Recruitment Company" loading="lazy"></div><div><div class="cl-name">Nuqwa Recruitment Company</div><div class="cl-type">Human Resources</div></div></div><div class="cl-card reveal" style="transition-delay:0.12s"><div class="cl-logo-wrap"><img src="/assets/clients/elite-allies-law.png" alt="Elite Allies Law Firm" loading="lazy"></div><div><div class="cl-name">Elite Allies Law Firm</div><div class="cl-type">Legal Consulting</div></div></div><div class="cl-card reveal" style="transition-delay:0.00s"><div class="cl-logo-wrap"><img src="/assets/clients/anmat-alharaka.png" alt="Anmat Al Haraka Company" loading="lazy"></div><div><div class="cl-name">Anmat Al Haraka Company</div><div class="cl-type">Services Sector</div></div></div><div class="cl-card reveal" style="transition-delay:0.06s"><div class="cl-logo-wrap"><img src="/assets/clients/takafo-law.png" alt="Takafo Law &amp; Legal Consulting Company" loading="lazy"></div><div><div class="cl-name">Takafo Law &amp; Legal Consulting Company</div><div class="cl-type">Legal Consulting</div></div></div><div class="cl-card reveal" style="transition-delay:0.12s"><div class="cl-logo-wrap"><img src="/assets/clients/elite-investment.png" alt="Elite for Investment" loading="lazy"></div><div><div class="cl-name">Elite for Investment</div><div class="cl-type">Investment Sector</div></div></div><div class="cl-card reveal" style="transition-delay:0.00s"><div class="cl-logo-wrap"><img src="/assets/clients/hwkm.png" alt="Modern Systems Foundations Company" loading="lazy"></div><div><div class="cl-name">Modern Systems Foundations Company</div><div class="cl-type">Technology Sector</div></div></div><div class="cl-card reveal" style="transition-delay:0.06s"><div class="cl-logo-wrap"><img src="/assets/clients/alqudra-almuharrika.png" alt="Al Qudra Al Muharrika Trading Company" loading="lazy"></div><div><div class="cl-name">Al Qudra Al Muharrika Trading Company</div><div class="cl-type">Commercial Sector</div></div></div><div class="cl-card reveal" style="transition-delay:0.12s"><div class="cl-logo-wrap"><img src="/assets/clients/wfitness.png" alt="Sports Fitness Business Company" loading="lazy"></div><div><div class="cl-name">Sports Fitness Business Company</div><div class="cl-type">Sports Sector</div></div></div></div>
-</section>
+<style>
+.cw{padding:4.5rem 5vw;background:var(--w)}.cw-in{max-width:1180px;margin:0 auto}
+.cw-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin:0 0 3rem}
+.cw-stat{background:var(--gtint);border:1px solid var(--bd);border-radius:16px;padding:1.4rem;text-align:center}
+.cw-stat b{display:block;font-size:2rem;color:var(--g);line-height:1.2}.cw-stat span{font-size:.88rem;color:var(--t3)}
+.cw-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.cw-card{background:var(--w);border:1px solid var(--bd);border-radius:18px;padding:1.6rem 1.2rem 1.4rem;text-align:center;display:flex;flex-direction:column;align-items:center;gap:.55rem;transition:transform .3s,box-shadow .3s,border-color .3s}
+.cw-card:hover{transform:translateY(-4px);box-shadow:var(--sh2);border-color:transparent}
+.cw-logo{height:84px;width:100%;display:flex;align-items:center;justify-content:center;margin-bottom:.3rem}
+.cw-card{min-width:0}.cw-logo img{max-height:76px;max-width:min(150px,100%);object-fit:contain;filter:grayscale(1);opacity:.75;transition:filter .3s,opacity .3s}
+.cw-card:hover .cw-logo img{filter:none;opacity:1}
+.cw-name{font-weight:700;color:var(--t);font-size:.95rem;line-height:1.6}
+.cw-tag{font-size:.75rem;font-weight:700;color:var(--gold);background:#fbf5e6;padding:.2rem .75rem;border-radius:999px}
+.cw-rv{margin-top:3rem;background:linear-gradient(160deg,var(--g),var(--g2));border-radius:20px;padding:2rem 2.2rem;display:flex;align-items:center;justify-content:space-between;gap:1.5rem;flex-wrap:wrap;color:#fff}
+.cw-rv h3{margin:0 0 .3rem;font-size:1.3rem;color:#fff}.cw-rv p{margin:0;color:rgba(255,255,255,.78);font-size:.92rem}
+.cw-rv a{background:var(--gold2);color:var(--g);font-weight:700;padding:.8rem 1.6rem;border-radius:10px;text-decoration:none}
+@media(max-width:980px){.cw-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:640px){.cw{padding:3rem 1.2rem}.cw-grid{grid-template-columns:repeat(2,1fr);gap:.8rem}.cw-stats{grid-template-columns:repeat(3,1fr);gap:.5rem}.cw-stat{padding:1rem .4rem}.cw-stat b{font-size:1.4rem}.cw-stat span{font-size:.75rem}.cw-name{font-size:.85rem}.cw-logo img{filter:none;opacity:1}}
+</style>
+<section class="cw"><div class="cw-in">
+<div class="cw-stats"><div class="cw-stat"><b>9+</b><span>companies trusted us</span></div><div class="cw-stat"><b>8</b><span>different sectors</span></div><div class="cw-stat"><b>2025</b><span>launched from Riyadh</span></div></div>
+<div class="sl">Our Clients</div><h2 class="st">Companies that trust Itqan</h2><div class="gline" style="margin-bottom:2.2rem"></div>
+<div class="cw-grid"><div class="cw-card reveal"><div class="cw-logo"><img src="/assets/clients/rheoserve.png" alt="Rheoserve Industrial Solutions Company" loading="lazy" width="150" height="76"></div><div class="cw-name">Rheoserve Industrial Solutions Company</div><span class="cw-tag">Industrial Sector</span></div><div class="cw-card reveal"><div class="cw-logo"><img src="/assets/clients/aswar.png" alt="Aswar United Holding Company" loading="lazy" width="150" height="76"></div><div class="cw-name">Aswar United Holding Company</div><span class="cw-tag">Investment Sector</span></div><div class="cw-card reveal"><div class="cw-logo"><img src="/assets/clients/nsr-event.png" alt="Rikaz Najd Company" loading="lazy" width="150" height="76"></div><div class="cw-name">Rikaz Najd Company</div><span class="cw-tag">Commercial Sector</span></div><div class="cw-card reveal"><div class="cw-logo"><img src="/assets/clients/anfas-care.png" alt="Anfas Care Company" loading="lazy" width="150" height="76"></div><div class="cw-name">Anfas Care Company</div><span class="cw-tag">Services Sector</span></div><div class="cw-card reveal"><div class="cw-logo"><img src="/assets/clients/nuqwa.png" alt="Nuqwa Recruitment Company" loading="lazy" width="150" height="76"></div><div class="cw-name">Nuqwa Recruitment Company</div><span class="cw-tag">Human Resources</span></div><div class="cw-card reveal"><div class="cw-logo"><img src="/assets/clients/elite-allies-law.png" alt="Elite Allies Law Firm" loading="lazy" width="150" height="76"></div><div class="cw-name">Elite Allies Law Firm</div><span class="cw-tag">Legal Consulting</span></div><div class="cw-card reveal"><div class="cw-logo"><img src="/assets/clients/anmat-alharaka.png" alt="Anmat Al Haraka Company" loading="lazy" width="150" height="76"></div><div class="cw-name">Anmat Al Haraka Company</div><span class="cw-tag">Services Sector</span></div><div class="cw-card reveal"><div class="cw-logo"><img src="/assets/clients/takafo-law.png" alt="Takafo Law &amp; Legal Consulting Company" loading="lazy" width="150" height="76"></div><div class="cw-name">Takafo Law &amp; Legal Consulting Company</div><span class="cw-tag">Legal Consulting</span></div><div class="cw-card reveal"><div class="cw-logo"><img src="/assets/clients/elite-investment.png" alt="Elite for Investment" loading="lazy" width="150" height="76"></div><div class="cw-name">Elite for Investment</div><span class="cw-tag">Investment Sector</span></div><div class="cw-card reveal"><div class="cw-logo"><img src="/assets/clients/hwkm.png" alt="Modern Systems Foundations Company" loading="lazy" width="150" height="76"></div><div class="cw-name">Modern Systems Foundations Company</div><span class="cw-tag">Technology Sector</span></div><div class="cw-card reveal"><div class="cw-logo"><img src="/assets/clients/alqudra-almuharrika.png" alt="Al Qudra Al Muharrika Trading Company" loading="lazy" width="150" height="76"></div><div class="cw-name">Al Qudra Al Muharrika Trading Company</div><span class="cw-tag">Commercial Sector</span></div><div class="cw-card reveal"><div class="cw-logo"><img src="/assets/clients/wfitness.png" alt="Sports Fitness Business Company" loading="lazy" width="150" height="76"></div><div class="cw-name">Sports Fitness Business Company</div><span class="cw-tag">Sports Sector</span></div></div>
+</div></section>
 <section class="rv-sec" data-reviews-section data-lang="en" data-limit="6" hidden><div class="rv-head"><h2>What our clients say</h2><p>Reviews written by Itqan clients themselves.</p></div><div class="rv-grid" data-reviews-list></div></section>
-<div class="rv-more" style="padding:1.2rem 1rem 2.5rem"><a href="/en/review/">Share your review</a></div>
+<section class="cw" style="padding-top:0"><div class="cw-in"><div class="cw-rv"><div><h3>An Itqan client?</h3><p>Share your experience and we will feature your review here once approved.</p></div><a href="/en/review/">Write a review →</a></div></div></section>
 <div class="cta">
   <h2>Want to be <em>the next success story</em>?</h2>
   <p>Talk to us today and start your business's growth journey.</p>
@@ -464,7 +480,7 @@ p,.faq-a,.svc-item p{text-align:justify;text-align-last:left}
       <li><a href="/en/">Home</a></li>
       <li><a href="/en/about/">About Us</a></li>
       <li><a href="/en/services/">Our Services</a></li>
-      <li><a href="/en/success-stories/">Success Stories</a></li>
+      <li><a href="/en/success-stories/">Our Clients</a></li>
       <li><a href="/en/blog/">Blog</a></li>
       <li><a href="/en/contact/">Contact Us</a></li>
     </ul></div>

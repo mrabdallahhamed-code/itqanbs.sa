@@ -410,6 +410,7 @@ p,.faq-a,.svc-item p{text-align:justify;text-align-last:left}
 
 @media(max-width:640px){.ft{grid-template-columns:1fr;gap:2rem}.ft>*{min-width:0}}
 /*sp2-tight*/@media(max-width:900px){section{padding-top:2.6rem;padding-bottom:2.6rem}.jr{padding-top:2.4rem;padding-bottom:2.4rem}.jr-grid{gap:.8rem}}</style>
+<style id="ta-fix">[class*="card"] p,[class*="-item"] p,.page-hero p,.hero p,.cta p,.ft p,footer p{text-align:start;text-align-last:auto}@media(max-width:640px){p{text-align:start;text-align-last:auto}}</style>
 </head>
 <body>
 <a href="/en/#home" class="skip-link">Skip to content</a>
@@ -432,16 +433,66 @@ p,.faq-a,.svc-item p{text-align:justify;text-align-last:left}
   <h1>Services that take you <em>from idea to operation</em></h1>
   <p>Four stages cover your business's full journey. Start at the stage that suits you, or talk to us and we will map the way.</p>
 </section>
-<section class="services-sec"><div class="sl">Stage one</div><h2 class="st">Consulting & Feasibility Studies</h2><div class="gline"></div><div class="svc-grid"><a class="svc-card reveal" href="/en/services/consulting/"><h3>Consulting & Feasibility Studies</h3><p>The right decision before you start: your idea's feasibility, the best entity and the expected cost.</p><span class="svc-more">Learn more ←</span></a></div></section>
-<section class="services-sec" style="background:var(--off)"><div class="sl">Stage two</div><h2 class="st">Company Formation</h2><div class="gline"></div><div class="svc-grid"><a class="svc-card reveal" href="/en/services/formation/"><h3>Saudi or foreign company formation</h3><p>We handle the procedures from choosing the entity to start-up, while you follow every step.</p><span class="svc-more">Learn more ←</span></a><a class="svc-card reveal" href="/en/foreign-investor/"><h3>Foreign investor</h3><p>100% foreign ownership in open activities, with a complete guide in our foreign investor section.</p><span class="svc-more">Learn more ←</span></a></div></section>
-<section class="services-sec"><div class="sl">Stage three</div><h2 class="st">Support & Operations</h2><div class="gline"></div><div class="svc-grid"><a class="svc-card reveal" href="/en/services/hr/"><h3>Human Resources</h3><p>Structures, policies, hiring and performance, in a system that works from day one.</p><span class="svc-more">Learn more ←</span></a><a class="svc-card reveal" href="/en/services/marketing/"><h3>Marketing & Business Growth</h3><p>A growth plan that connects marketing to sales and measures results.</p><span class="svc-more">Learn more ←</span></a><a class="svc-card reveal" href="/en/services/erp/"><h3>ERP & Digital Transformation</h3><p>A system that connects your business in one place and saves your team time.</p><span class="svc-more">Learn more ←</span></a></div></section>
-<section class="services-sec" style="background:var(--off)"><div class="sl">Stage four</div><h2 class="st">Digital Platforms</h2><div class="gline"></div><div class="svc-grid"><a class="svc-card reveal" href="/en/platforms/"><h3>Itqan platforms</h3><p>Digital tools to follow your requests and run your business.</p><span class="svc-more">Learn more ←</span></a></div></section>
-
+<style>
+.sx{padding:4.5rem 5vw;background:var(--w)}
+.sx-in{max-width:1180px;margin:0 auto}
+.sx-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin:0 0 3.2rem;position:relative;counter-reset:st}
+.sx-steps::before{content:"";position:absolute;top:22px;left:12%;right:12%;height:2px;background:linear-gradient(90deg,var(--gold2),var(--g3));opacity:.35}
+.sx-step{text-align:center;position:relative;text-decoration:none;color:inherit;padding:0 .5rem}
+.sx-step b{display:grid;place-items:center;width:46px;height:46px;margin:0 auto .7rem;border-radius:50%;background:var(--g);color:var(--gold3);font-size:1.05rem;position:relative;z-index:1;box-shadow:0 0 0 6px var(--w);transition:transform .25s}
+.sx-step:hover b{transform:scale(1.08)}
+.sx-step strong{display:block;font-size:1rem;color:var(--t);margin-bottom:.2rem}
+.sx-step span{font-size:.82rem;color:var(--t3)}
+.sx-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.sx-card{display:flex;flex-direction:column;background:var(--w);border:1px solid var(--bd);border-radius:18px;padding:1.7rem 1.6rem;text-decoration:none;color:inherit;position:relative;overflow:hidden;transition:transform .3s,box-shadow .3s,border-color .3s}
+.sx-card::after{content:"";position:absolute;top:0;right:0;left:0;height:3px;background:linear-gradient(90deg,var(--gold2),var(--g3));transform:scaleX(0);transform-origin:left;transition:transform .35s}
+.sx-card:hover{transform:translateY(-4px);box-shadow:var(--sh2);border-color:transparent}
+.sx-card:hover::after{transform:scaleX(1)}
+.sx-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:1.1rem}
+.sx-ico{width:52px;height:52px;border-radius:14px;background:var(--gpale);color:var(--g);display:grid;place-items:center}
+.sx-ico svg{width:26px;height:26px}
+.sx-tag{font-size:.72rem;font-weight:700;color:var(--gold);background:#fbf5e6;padding:.25rem .7rem;border-radius:999px}
+.sx-card h3{font-size:1.2rem;color:var(--t);margin:0 0 .5rem}
+.sx-card p,.sx-card li{text-align:left}
+.sx-card p{font-size:.9rem;color:var(--t3);line-height:1.85;margin:0 0 1rem}
+.sx-card ul{list-style:none;padding:0;margin:0 0 1.3rem;display:grid;gap:.45rem}
+.sx-card li{font-size:.85rem;color:var(--t2);display:flex;gap:.5rem;align-items:flex-start}
+.sx-card li::before{content:"✓";color:var(--g3);font-weight:700}
+.sx-more{margin-top:auto;font-weight:700;font-size:.9rem;color:var(--g);display:inline-flex;gap:.4rem;align-items:center}
+.sx-card:hover .sx-more{color:var(--gold)}
+.sx-card.feat{background:linear-gradient(160deg,var(--g),var(--g2));border:none;color:#fff}
+.sx-card.feat h3{color:#fff}.sx-card.feat p,.sx-card.feat li{color:rgba(255,255,255,.82)}
+.sx-card.feat .sx-ico{background:rgba(255,255,255,.1);color:var(--gold3)}
+.sx-card.feat .sx-more{color:var(--gold3)}.sx-card.feat li::before{color:var(--gold3)}
+.sx-who{grid-template-columns:repeat(4,1fr)!important}
+@media(max-width:980px){.sx-who{grid-template-columns:repeat(2,1fr)!important}.sx-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.sx-who{grid-template-columns:1fr!important}.sx{padding:3rem 1.2rem}.sx-grid{grid-template-columns:1fr}.sx-steps{grid-template-columns:repeat(2,1fr);row-gap:1.6rem}.sx-steps::before{display:none}}
+</style>
+<section class="sx" aria-labelledby="sx-h">
+<div class="sx-in">
+<div class="sl">Your business journey</div><h2 class="st" id="sx-h">Four stages… one partner</h2><div class="gline" style="margin-bottom:2.4rem"></div>
+<div class="sx-steps" role="list" aria-label="Service stages">
+<a class="sx-step" href="/en/services/consulting/"><b>1</b><strong>Consulting</strong><span>An informed decision first</span></a>
+<a class="sx-step" href="/en/services/formation/"><b>2</b><strong>Formation</strong><span>Saudi or foreign investor</span></a>
+<a class="sx-step" href="/en/services/support/"><b>3</b><strong>Support &amp; Operations</strong><span>HR, marketing and ERP</span></a>
+<a class="sx-step" href="/en/platforms/"><b>4</b><strong>Digital Platforms</strong><span>Track it all with one account</span></a>
+</div>
+<div class="sx-grid">
+<a class="sx-card reveal" href="/en/services/consulting/"><div class="sx-top"><span class="sx-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></span><span class="sx-tag">Stage 1</span></div><h3>Consulting &amp; Feasibility Studies</h3><p>The right decision before you start: idea feasibility, the best entity and the expected cost.</p><ul><li>Economic and market feasibility studies</li><li>Choosing the right legal entity</li><li>Cost estimates before you commit</li></ul><span class="sx-more">Learn more →</span></a>
+<a class="sx-card reveal" href="/en/services/formation/"><div class="sx-top"><span class="sx-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V8l7-5 7 5v13"/><path d="M9 21v-6h6v6"/></svg></span><span class="sx-tag">Stage 2</span></div><h3>Saudi Company Formation</h3><p>We handle everything from entity choice to start of operations while you track each step.</p><ul><li>Articles of association and CR</li><li>Online tracking via Mubtada</li><li>Clear cost before you start</li></ul><span class="sx-more">Learn more →</span></a>
+<a class="sx-card feat reveal" href="/en/foreign-investor/"><div class="sx-top"><span class="sx-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18a14 14 0 0 1 0-18"/></svg></span><span class="sx-tag">Stage 2</span></div><h3>Foreign Investors</h3><p>100% foreign ownership in open activities, from the investment license to commercial registration.</p><ul><li>MISA investment license</li><li>Document authentication and registration</li><li>Post-incorporation obligations</li></ul><span class="sx-more">Learn more →</span></a>
+<a class="sx-card reveal" href="/en/services/hr/"><div class="sx-top"><span class="sx-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7"/><path d="M18 14a6 6 0 0 1 3.5 6"/></svg></span><span class="sx-tag">Stage 3</span></div><h3>Human Resources</h3><p>Structures, policies, hiring and performance reviews, working from day one.</p><ul><li>Org structure and job descriptions</li><li>Internal policies and bylaws</li><li>Hiring and performance reviews</li></ul><span class="sx-more">Learn more →</span></a>
+<a class="sx-card reveal" href="/en/services/marketing/"><div class="sx-top"><span class="sx-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l15-6v14L3 13z"/><path d="M7 13v5a2 2 0 0 0 4 0v-4"/></svg></span><span class="sx-tag">Stage 3</span></div><h3>Marketing &amp; Growth</h3><p>A growth plan that ties marketing to sales and measures results.</p><ul><li>Marketing and content strategy</li><li>Well-planned digital campaigns</li><li>Measuring and improving ROI</li></ul><span class="sx-more">Learn more →</span></a>
+<a class="sx-card reveal" href="/en/services/erp/"><div class="sx-top"><span class="sx-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8"/><path d="M7 13l3-3 2 2 4-4"/></svg></span><span class="sx-tag">Stage 3</span></div><h3>ERP &amp; Digital Transformation</h3><p>One system that connects your business and saves your team time.</p><ul><li>Process analysis and automation</li><li>Implementing the right ERP</li><li>Team training</li></ul><span class="sx-more">Learn more →</span></a>
+</div>
+<a class="sx-card feat reveal" href="/en/platforms/" style="margin-top:1.4rem;flex-direction:row;align-items:center;gap:1.4rem;flex-wrap:wrap"><span class="sx-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span><div style="flex:1;min-width:220px"><span class="sx-tag">Stage 4</span><h3 style="margin-top:.5rem">Itqan Digital Platforms</h3><p style="margin:0">Mubtada, Simam, Itqan Store, Estirdad, Rukn and Mehwar — all with one account.</p></div><span class="sx-more">Explore the platforms →</span></a>
+</div>
+</section>
 <section class="services-sec" id="who-serve" style="background:var(--off)">
   <div class="sl">Who We Serve</div>
   <h2 class="st">For every stage of your business</h2>
   <div class="gline"></div>
-  <div class="svc-grid"><div class="svc-card reveal"><div class="svc-ico"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2c3 2 4.5 5.5 4.5 9.5 0 2-1 4-2 5.5l-2.5 3-2.5-3c-1-1.5-2-3.5-2-5.5C7.5 7.5 9 4 12 2Z"/><circle cx="12" cy="10" r="1.8"/><path d="M8.5 15 6 17.5V21l3-1.5M15.5 15l2.5 2.5V21l-3-1.5"/></svg></div><h3>Startups</h3><p>We walk with you from idea to incorporation, building the right foundation for growth.</p></div><div class="svc-card reveal" style="transition-delay:.06s"><div class="svc-ico"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 21h16M6 21V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v17M9 8h2M13 8h2M9 12h2M13 12h2M9 16h2M13 16h2"/></svg></div><h3>Established Businesses</h3><p>We develop your operations and raise your operational and financial efficiency.</p></div><div class="svc-card reveal" style="transition-delay:.12s"><div class="svc-ico"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17l5-5 4 4 8-9"/><path d="M15 7h5v5"/></svg></div><h3>Expanding Businesses</h3><p>We design solutions that keep pace with your rapid growth and its requirements.</p></div><div class="svc-card reveal" style="transition-delay:.18s"><div class="svc-ico"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 21V11l5 3v-3l5 3v-3l5 3v7z"/><path d="M3 21h18M8 21v-4M13 21v-4M18 21v-4"/></svg></div><h3>Factories &amp; Industrial Facilities</h3><p>Targeted solutions covering development, automation and studies.</p></div></div>
+  <div class="svc-grid sx-who"><div class="svc-card reveal"><div class="svc-ico"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2c3 2 4.5 5.5 4.5 9.5 0 2-1 4-2 5.5l-2.5 3-2.5-3c-1-1.5-2-3.5-2-5.5C7.5 7.5 9 4 12 2Z"/><circle cx="12" cy="10" r="1.8"/><path d="M8.5 15 6 17.5V21l3-1.5M15.5 15l2.5 2.5V21l-3-1.5"/></svg></div><h3>Startups</h3><p>We walk with you from idea to incorporation, building the right foundation for growth.</p></div><div class="svc-card reveal" style="transition-delay:.06s"><div class="svc-ico"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 21h16M6 21V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v17M9 8h2M13 8h2M9 12h2M13 12h2M9 16h2M13 16h2"/></svg></div><h3>Established Businesses</h3><p>We develop your operations and raise your operational and financial efficiency.</p></div><div class="svc-card reveal" style="transition-delay:.12s"><div class="svc-ico"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17l5-5 4 4 8-9"/><path d="M15 7h5v5"/></svg></div><h3>Expanding Businesses</h3><p>We design solutions that keep pace with your rapid growth and its requirements.</p></div><div class="svc-card reveal" style="transition-delay:.18s"><div class="svc-ico"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 21V11l5 3v-3l5 3v-3l5 3v7z"/><path d="M3 21h18M8 21v-4M13 21v-4M18 21v-4"/></svg></div><h3>Factories &amp; Industrial Facilities</h3><p>Targeted solutions covering development, automation and studies.</p></div></div>
 </section>
 <section class="why" style="background:var(--w)">
   <div class="sl">Flexible engagement</div>
@@ -471,7 +522,7 @@ p,.faq-a,.svc-item p{text-align:justify;text-align-last:left}
       <li><a href="/en/">Home</a></li>
       <li><a href="/en/about/">About Us</a></li>
       <li><a href="/en/services/">Our Services</a></li>
-      <li><a href="/en/success-stories/">Success Stories</a></li>
+      <li><a href="/en/success-stories/">Our Clients</a></li>
       <li><a href="/en/blog/">Blog</a></li>
       <li><a href="/en/contact/">Contact Us</a></li>
     </ul></div>
