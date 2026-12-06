@@ -432,16 +432,67 @@ p,.faq-a,.svc-item p{text-align:justify;text-align-last:right}
   <h1>خدمات تقودك <em>من الفكرة إلى التشغيل</em></h1>
   <p>أربع مراحل تغطي رحلة منشأتك كاملة. ابدأ من المرحلة التي تناسبك، أو تحدث معنا لنرسم لك الطريق.</p>
 </section>
-<section class="services-sec"><div class="sl">المرحلة الأولى</div><h2 class="st">الاستشارات ودراسات الجدوى</h2><div class="gline"></div><div class="svc-grid"><a class="svc-card reveal" href="/services/consulting/"><h3>الاستشارات ودراسات الجدوى</h3><p>قرار صحيح قبل أن تبدأ: جدوى الفكرة والكيان الأنسب والتكلفة المتوقعة.</p><span class="svc-more">اعرف المزيد ←</span></a></div></section>
-<section class="services-sec" style="background:var(--off)"><div class="sl">المرحلة الثانية</div><h2 class="st">التأسيس</h2><div class="gline"></div><div class="svc-grid"><a class="svc-card reveal" href="/services/formation/"><h3>تأسيس شركة سعودية أو أجنبية</h3><p>نتولى الإجراءات من اختيار الكيان حتى بدء النشاط، وأنت تتابع كل خطوة.</p><span class="svc-more">اعرف المزيد ←</span></a><a class="svc-card reveal" href="/foreign-investor/"><h3>المستثمر الأجنبي</h3><p>ملكية أجنبية 100% في الأنشطة المفتوحة، بدليل كامل في قسم المستثمر الأجنبي.</p><span class="svc-more">اعرف المزيد ←</span></a></div></section>
-<section class="services-sec"><div class="sl">المرحلة الثالثة</div><h2 class="st">الدعم والتشغيل</h2><div class="gline"></div><div class="svc-grid"><a class="svc-card reveal" href="/services/hr/"><h3>الموارد البشرية</h3><p>هياكل وسياسات وتوظيف وتقييم أداء، بنظام يعمل من أول يوم.</p><span class="svc-more">اعرف المزيد ←</span></a><a class="svc-card reveal" href="/services/marketing/"><h3>التسويق ونمو الأعمال</h3><p>خطة نمو تربط التسويق بالمبيعات وتقيس النتائج.</p><span class="svc-more">اعرف المزيد ←</span></a><a class="svc-card reveal" href="/services/erp/"><h3>ERP والتحول الرقمي</h3><p>نظام يربط أعمالك في مكان واحد ويوفّر وقت فريقك.</p><span class="svc-more">اعرف المزيد ←</span></a></div></section>
-<section class="services-sec" style="background:var(--off)"><div class="sl">المرحلة الرابعة</div><h2 class="st">المنصات الرقمية</h2><div class="gline"></div><div class="svc-grid"><a class="svc-card reveal" href="/platforms/"><h3>منصات إتقان</h3><p>أدوات رقمية لمتابعة طلباتك وإدارة أعمالك.</p><span class="svc-more">اعرف المزيد ←</span></a></div></section>
+<style>
+.sx{padding:4.5rem 5vw;background:var(--w)}
+.sx-in{max-width:1180px;margin:0 auto}
+.sx-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin:0 0 3.2rem;position:relative;counter-reset:st}
+.sx-steps::before{content:"";position:absolute;top:22px;right:12%;left:12%;height:2px;background:linear-gradient(90deg,var(--gold2),var(--g3));opacity:.35}
+.sx-step{text-align:center;position:relative;text-decoration:none;color:inherit;padding:0 .5rem}
+.sx-step b{display:grid;place-items:center;width:46px;height:46px;margin:0 auto .7rem;border-radius:50%;background:var(--g);color:var(--gold3);font-size:1.05rem;position:relative;z-index:1;box-shadow:0 0 0 6px var(--w);transition:transform .25s}
+.sx-step:hover b{transform:scale(1.08)}
+.sx-step strong{display:block;font-size:1rem;color:var(--t);margin-bottom:.2rem}
+.sx-step span{font-size:.82rem;color:var(--t3)}
+.sx-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.sx-card{display:flex;flex-direction:column;background:var(--w);border:1px solid var(--bd);border-radius:18px;padding:1.7rem 1.6rem;text-decoration:none;color:inherit;position:relative;overflow:hidden;transition:transform .3s,box-shadow .3s,border-color .3s}
+.sx-card::after{content:"";position:absolute;top:0;right:0;left:0;height:3px;background:linear-gradient(90deg,var(--gold2),var(--g3));transform:scaleX(0);transform-origin:right;transition:transform .35s}
+.sx-card:hover{transform:translateY(-4px);box-shadow:var(--sh2);border-color:transparent}
+.sx-card:hover::after{transform:scaleX(1)}
+.sx-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:1.1rem}
+.sx-ico{width:52px;height:52px;border-radius:14px;background:var(--gpale);color:var(--g);display:grid;place-items:center}
+.sx-ico svg{width:26px;height:26px}
+.sx-tag{font-size:.72rem;font-weight:700;color:var(--gold);background:#fbf5e6;padding:.25rem .7rem;border-radius:999px}
+.sx-card h3{font-size:1.2rem;color:var(--t);margin:0 0 .5rem}
+.sx-card p,.sx-card li{text-align:right}
+.sx-card p{font-size:.9rem;color:var(--t3);line-height:1.85;margin:0 0 1rem}
+.sx-card ul{list-style:none;padding:0;margin:0 0 1.3rem;display:grid;gap:.45rem}
+.sx-card li{font-size:.85rem;color:var(--t2);display:flex;gap:.5rem;align-items:flex-start}
+.sx-card li::before{content:"✓";color:var(--g3);font-weight:700}
+.sx-more{margin-top:auto;font-weight:700;font-size:.9rem;color:var(--g);display:inline-flex;gap:.4rem;align-items:center}
+.sx-card:hover .sx-more{color:var(--gold)}
+.sx-card.feat{background:linear-gradient(160deg,var(--g),var(--g2));border:none;color:#fff}
+.sx-card.feat h3{color:#fff}.sx-card.feat p,.sx-card.feat li{color:rgba(255,255,255,.82)}
+.sx-card.feat .sx-ico{background:rgba(255,255,255,.1);color:var(--gold3)}
+.sx-card.feat .sx-more{color:var(--gold3)}.sx-card.feat li::before{color:var(--gold3)}
+.sx-who{grid-template-columns:repeat(4,1fr)!important}
+@media(max-width:980px){.sx-who{grid-template-columns:repeat(2,1fr)!important}.sx-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.sx-who{grid-template-columns:1fr!important}.sx{padding:3rem 1.2rem}.sx-grid{grid-template-columns:1fr}.sx-steps{grid-template-columns:repeat(2,1fr);row-gap:1.6rem}.sx-steps::before{display:none}}
+</style>
+<section class="sx" aria-labelledby="sx-h">
+<div class="sx-in">
+<div class="sl">رحلة منشأتك</div><h2 class="st" id="sx-h">أربع مراحل… وشريك واحد</h2><div class="gline" style="margin-bottom:2.4rem"></div>
+<div class="sx-steps" role="list" aria-label="مراحل الخدمات">
+<a class="sx-step" href="/services/consulting/"><b>١</b><strong>الاستشارة</strong><span>قرار مدروس قبل البدء</span></a>
+<a class="sx-step" href="/services/formation/"><b>٢</b><strong>التأسيس</strong><span>سعودي أو مستثمر أجنبي</span></a>
+<a class="sx-step" href="/services/support/"><b>٣</b><strong>الدعم والتشغيل</strong><span>موارد بشرية وتسويق وERP</span></a>
+<a class="sx-step" href="/platforms/"><b>٤</b><strong>المنصات الرقمية</strong><span>تابع كل شيء بحساب واحد</span></a>
+</div>
+<div class="sx-grid">
+<a class="sx-card reveal" href="/services/consulting/"><div class="sx-top"><span class="sx-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></span><span class="sx-tag">المرحلة ١</span></div><h3>الاستشارات ودراسات الجدوى</h3><p>قرار صحيح قبل أن تبدأ: جدوى الفكرة، والكيان الأنسب، والتكلفة المتوقعة.</p><ul><li>دراسات جدوى اقتصادية وتسويقية</li><li>اختيار الكيان القانوني المناسب</li><li>تقدير التكلفة قبل الالتزام</li></ul><span class="sx-more">اعرف المزيد ←</span></a>
+<a class="sx-card reveal" href="/services/formation/"><div class="sx-top"><span class="sx-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V8l7-5 7 5v13"/><path d="M9 21v-6h6v6"/></svg></span><span class="sx-tag">المرحلة ٢</span></div><h3>تأسيس الشركات السعودية</h3><p>نتولى الإجراءات من اختيار الكيان حتى بدء النشاط، وأنت تتابع كل خطوة.</p><ul><li>عقد التأسيس والسجل التجاري</li><li>متابعة إلكترونية عبر منصة مبتدأ</li><li>تكلفة واضحة قبل البدء</li></ul><span class="sx-more">اعرف المزيد ←</span></a>
+<a class="sx-card feat reveal" href="/foreign-investor/"><div class="sx-top"><span class="sx-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18a14 14 0 0 1 0-18"/></svg></span><span class="sx-tag">المرحلة ٢</span></div><h3>المستثمر الأجنبي</h3><p>ملكية أجنبية 100% في الأنشطة المفتوحة، من الترخيص الاستثماري حتى السجل التجاري.</p><ul><li>رخصة وزارة الاستثمار (MISA)</li><li>توثيق المستندات وتسجيل الشركة</li><li>التزامات ما بعد التأسيس</li></ul><span class="sx-more">اعرف المزيد ←</span></a>
+<a class="sx-card reveal" href="/services/hr/"><div class="sx-top"><span class="sx-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7"/><path d="M18 14a6 6 0 0 1 3.5 6"/></svg></span><span class="sx-tag">المرحلة ٣</span></div><h3>الموارد البشرية</h3><p>هياكل وسياسات وتوظيف وتقييم أداء، بنظام يعمل من أول يوم.</p><ul><li>الهيكل التنظيمي والوصف الوظيفي</li><li>اللوائح والسياسات الداخلية</li><li>التوظيف وتقييم الأداء</li></ul><span class="sx-more">اعرف المزيد ←</span></a>
+<a class="sx-card reveal" href="/services/marketing/"><div class="sx-top"><span class="sx-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l15-6v14L3 13z"/><path d="M7 13v5a2 2 0 0 0 4 0v-4"/></svg></span><span class="sx-tag">المرحلة ٣</span></div><h3>التسويق ونمو الأعمال</h3><p>خطة نمو تربط التسويق بالمبيعات وتقيس النتائج بالأرقام.</p><ul><li>استراتيجية تسويق ومحتوى</li><li>حملات رقمية مدروسة</li><li>قياس العائد وتحسينه</li></ul><span class="sx-more">اعرف المزيد ←</span></a>
+<a class="sx-card reveal" href="/services/erp/"><div class="sx-top"><span class="sx-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8"/><path d="M7 13l3-3 2 2 4-4"/></svg></span><span class="sx-tag">المرحلة ٣</span></div><h3>ERP والتحول الرقمي</h3><p>نظام يربط أعمالك في مكان واحد ويوفّر وقت فريقك.</p><ul><li>تحليل الإجراءات وأتمتتها</li><li>تطبيق نظام ERP مناسب</li><li>تدريب الفريق على النظام</li></ul><span class="sx-more">اعرف المزيد ←</span></a>
+</div>
+<a class="sx-card feat reveal" href="/platforms/" style="margin-top:1.4rem;flex-direction:row;align-items:center;gap:1.4rem;flex-wrap:wrap"><span class="sx-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span><div style="flex:1;min-width:220px"><span class="sx-tag">المرحلة ٤</span><h3 style="margin-top:.5rem">منصات إتقان الرقمية</h3><p style="margin:0">مبتدأ، صمّام، متجر إتقان، استرداد، ركن، ومحور — كلها بحساب واحد.</p></div><span class="sx-more">استكشف المنصات ←</span></a>
+</div>
+</section>
 
 <section class="services-sec" id="who-serve" style="background:var(--off)">
   <div class="sl">من نخدم؟</div>
   <h2 class="st">لكل مرحلة من مراحل منشأتك</h2>
   <div class="gline"></div>
-  <div class="svc-grid">
+  <div class="svc-grid sx-who">
     <div class="svc-card reveal"><div class="svc-ico"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2c3 2 4.5 5.5 4.5 9.5 0 2-1 4-2 5.5l-2.5 3-2.5-3c-1-1.5-2-3.5-2-5.5C7.5 7.5 9 4 12 2Z"/><circle cx="12" cy="10" r="1.8"/><path d="M8.5 15 6 17.5V21l3-1.5M15.5 15l2.5 2.5V21l-3-1.5"/></svg></div><h3>المنشآت الناشئة</h3><p>نرافقك من الفكرة إلى التأسيس وبناء الأساس الصحيح للنمو.</p></div>
     <div class="svc-card reveal" style="transition-delay:.06s"><div class="svc-ico"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 21h16M6 21V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v17M9 8h2M13 8h2M9 12h2M13 12h2M9 16h2M13 16h2"/></svg></div><h3>المنشآت القائمة</h3><p>نطور عملياتك ونرفع كفاءتك التشغيلية والمالية.</p></div>
     <div class="svc-card reveal" style="transition-delay:.12s"><div class="svc-ico"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17l5-5 4 4 8-9"/><path d="M15 7h5v5"/></svg></div><h3>المنشآت في مرحلة التوسع</h3><p>نصمم الحلول التي تواكب نموك السريع ومتطلباته.</p></div>
