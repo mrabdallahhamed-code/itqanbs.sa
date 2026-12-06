@@ -24,7 +24,6 @@ Itqan is a services company: engagements are scoped to execute and operate the f
 - [Foreign Investors](https://www.itqanbs.sa/foreign-investor/) ([EN](https://www.itqanbs.sa/en/foreign-investor/)): investment license (MISA) and company incorporation in Saudi Arabia for non-Saudi investors, with guides in the blog.
 
 ## Sectors
-- [Sectors we serve](https://www.itqanbs.sa/sectors/)
 
 ## Digital platforms
 - [Mubtada (مبتدأ)](https://www.itqanbs.sa/): company incorporation and post-incorporation platform.
